@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Org conventions & contributing
+    url: https://github.com/Phase-Zero-Labs/.github/blob/main/CONTRIBUTING.md
+    about: How we name repos, branch, and open PRs across the org.
+  - name: Report a security issue
+    url: https://github.com/Phase-Zero-Labs/.github/blob/main/SECURITY.md
+    about: Please report vulnerabilities privately, not as a public issue.

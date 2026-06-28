@@ -1,56 +1,28 @@
 # Phase Zero Labs
 
-**Disrupting pharmaceutical development to accelerate cures and improve lives.**
+Tooling and research for organoid-based biology — imaging, histology, toxicity,
+and the data pipelines and apps around them.
 
-## Source of Truth
+## Conventions
 
-All organizational standards, processes, and guidelines live in **[shared-prompts](https://github.com/Phase-Zero-Labs/shared-prompts)**.
+Repositories in this org follow a few simple, automated conventions so that both
+people and coding agents can navigate them:
 
-Start there for:
-- [GitHub Practices](https://github.com/Phase-Zero-Labs/shared-prompts/blob/main/github-practices.md) - Repository standards and conventions
-- Development workflows
-- ML prompt templates
+- **Naming** — every repo is prefixed: `td-` (Tissue Dynamics), `pzl-` (Phase
+  Zero Labs), `shared-` (shared tooling/templates), `402-` (legacy/archived).
+- **Topics** — each repo carries a `type` (research / tool / app /
+  infrastructure / ...) and a `status` (active / maintenance / exploratory / ...).
+- **AGENTS.md** — each repo has an `AGENTS.md`: the one-page map of what it is,
+  how to run and test it, and where the danger zones are.
+- **Pull requests** — we prefer landing changes via PR for a clean history.
 
-## What We Do
+These are checked weekly by
+[shared-org-maintenance](https://github.com/Phase-Zero-Labs/shared-org-maintenance).
 
-We develop cutting-edge tools and analyses for drug discovery and tissue engineering:
+## Starting a new repo
 
-- **Organoid Technology** - Advanced 3D tissue models for drug testing
-- **Computational Biology** - RNA-seq analysis, toxicity prediction, biomarker discovery  
-- **Machine Learning** - AI-powered drug discovery and clinical data analysis
-- **Laboratory Automation** - High-throughput screening workflows
+Create from a template so it's compliant on day one:
 
-## Teams
-
-| Team | Focus | Repositories |
-|------|-------|--------------|
-| **Tissue Dynamics** (`td-core`) | Research, lab tools, analysis pipelines | `td-*` repos |
-| **Phase Zero Labs** (`pzl-core`) | AI/ML, clinical research, external tools | `pzl-*` repos |
-
-## Repository Prefixes
-
-| Prefix | Description |
-|--------|-------------|
-| `td-*` | Tissue Dynamics projects |
-| `pzl-*` | Phase Zero Labs projects |
-| `shared-*` | Shared tooling, templates, prompts |
-| `402-*` | Legacy/archived projects |
-
-## Technology Stack
-
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
-![Svelte](https://img.shields.io/badge/Svelte-FF3E00?style=flat&logo=svelte&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=flat&logo=r&logoColor=white)
-
-## Maintenance
-
-Repository compliance is automatically audited weekly. Non-compliant repos receive issues with remediation steps.
-
-See [shared-org-maintenance](https://github.com/Phase-Zero-Labs/shared-org-maintenance) for the audit system.
-
----
-
-<sub>Building the future of personalized medicine through innovative organoid technology and computational excellence.</sub>
+- `shared-python-starter` / `td-python-template` — Python projects
+- `pzl-dss-template` — DSS-catalogued data/analysis projects
+- *(coming)* a Hono + SolidJS + Cloudflare Workers starter for internal tools
